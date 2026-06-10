@@ -1,0 +1,27 @@
+# GitHub Pages Jekyll Configuration
+# Tortas del Deivi Website
+
+# Disable Jekyll processing
+markdown: kramdown
+theme: null
+
+# Cache headers
+future: true
+show_drafts: false
+
+# Build settings
+encoding: utf-8
+safe: true
+
+# URL settings
+url: "https://username.github.io"
+baseurl: "/tortas-del-deivi"
+
+# Exclude Jekyll processing on these files
+exclude:
+  - .gitignore
+  - README.md
+  - .nojekyll
+
+# Collections
+collections_dir: collections
